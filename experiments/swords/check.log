@@ -1,0 +1,9 @@
+eligible 249 kept 248
+forward 4 27 elapsed 3.5
+forward 8 27 elapsed 6.08
+forward 12 27 elapsed 9.0
+forward 16 27 elapsed 12.46
+forward 20 27 elapsed 15.08
+forward 24 27 elapsed 16.88
+max absolute hidden difference across prefix replays 6.67572e-06
+sparse replay checks 54 maximum KL discrepancy in nats 3.6797835110610744e-07

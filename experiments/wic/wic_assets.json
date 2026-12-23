@@ -1,0 +1,32 @@
+{
+  "gr/config.json": {
+    "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/resolve/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/config.json",
+    "bytes": 891,
+    "sha256": "25af0a4e4e85b781fa22c7cab240cda31714254a9d3d0f2f67e079693e1dd614"
+  },
+  "gr/model-00001-of-00002.safetensors": {
+    "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/resolve/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/model-00001-of-00002.safetensors",
+    "bytes": 1993497352,
+    "sha256": "6933b6375074dc6cc4c0b98c9e126cd5fc899ef0cd80db0a932a232c6393c9cd"
+  },
+  "gr/model-00002-of-00002.safetensors": {
+    "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/resolve/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/model-00002-of-00002.safetensors",
+    "bytes": 675779512,
+    "sha256": "271870f88e36f28ca87e86e11fa971b0b3e268fb9ac4495d42c66fdd1bc9d060"
+  },
+  "gr/model.safetensors.index.json": {
+    "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/resolve/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/model.safetensors.index.json",
+    "bytes": 19171,
+    "sha256": "e6fcaa59c4b5c12de1a6c0a2382a6aeea42ce98d0b1de681e649f85b739e07c8"
+  },
+  "gr/tokenizer.json": {
+    "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/resolve/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/tokenizer.json",
+    "bytes": 2057451,
+    "sha256": "d3b4df07a0ce3940b15c77e2ea17ab5627ca0c4bf982d2eb37966aea0a81c918"
+  },
+  "gr/wic_tr.parquet": {
+    "url": "https://huggingface.co/datasets/aps/super_glue/resolve/3de24cf8022e94f4ee4b9d55a6f539891524d646/wic/train-00000-of-00001.parquet",
+    "bytes": 410323,
+    "sha256": "d6d2231730f52800dba48219790ee9b76381bbba7c99ea76047081631877ec80"
+  }
+}

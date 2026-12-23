@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.DS_Store
+gr/
+raw/
+*.safetensors
+*.download
+*.part
+capture.npz
+wic_means.npz
+wic_word.npz

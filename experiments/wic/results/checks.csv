@@ -1,0 +1,9 @@
+﻿prompt,width,layout,reference,shared_count_agreement,max_abs_kl_diff_x1000,max_mean_diff_x1000,empty,fallback
+means,1,original,run1_original,1.0,0.0,0.0,0,0
+means,1,hot,run1_original,1.0,0.0,0.0,0,0
+means,16,original,archive16,0.999534233814625,11.582958359332887,0.02159592276417044,0,0
+means,16,hot,archive16,0.999534233814625,14.118137585088618,0.026566979218887177,0,0
+word,1,original,run1_original,1.0,0.0,0.0,0,7
+word,1,hot,run1_original,1.0,0.0,0.0,0,7
+word,16,original,archive16,1.0,8.537259758208169,0.01604881659858748,0,7
+word,16,hot,archive16,1.0,0.8662359179330945,0.00017173134408210444,0,7

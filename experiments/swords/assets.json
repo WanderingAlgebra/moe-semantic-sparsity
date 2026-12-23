@@ -1,0 +1,22 @@
+{
+  "gr/model-00001-of-00002.safetensors": {
+    "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/resolve/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/model-00001-of-00002.safetensors",
+    "bytes": 1993497352,
+    "sha256": "6933b6375074dc6cc4c0b98c9e126cd5fc899ef0cd80db0a932a232c6393c9cd"
+  },
+  "gr/model-00002-of-00002.safetensors": {
+    "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/resolve/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/model-00002-of-00002.safetensors",
+    "bytes": 675779512,
+    "sha256": "271870f88e36f28ca87e86e11fa971b0b3e268fb9ac4495d42c66fdd1bc9d060"
+  },
+  "gr/swords_test.json.gz": {
+    "url": "https://raw.githubusercontent.com/p-lambda/swords/main/assets/parsed/swords-v1.1_test.json.gz",
+    "bytes": 2935398,
+    "sha256": "f94b6b73c52fd4bd549180bc119d44e9f9097ec78240a8b42363add158e58480"
+  },
+  "gr/tokenizer.json": {
+    "url": "https://huggingface.co/ibm-granite/granite-3.1-1b-a400m-base/resolve/408b6e90baab8cf24f4aa9f8e19703ffa0a53b29/tokenizer.json",
+    "bytes": 2057451,
+    "sha256": "d3b4df07a0ce3940b15c77e2ea17ab5627ca0c4bf982d2eb37966aea0a81c918"
+  }
+}

@@ -1,0 +1,5 @@
+position 0 n 248 mean common 5.004032258064516 none 0 max noop KL 1.703942137509024e-12
+check vs old route 1 1.0 1.0
+position 1 n 248 mean common 6.883064516129032 none 0 max noop KL 0.0
+check vs old route 4 1.0 1.0
+position 4 n 248 mean common 7.520161290322581 none 0 max noop KL 0.0
